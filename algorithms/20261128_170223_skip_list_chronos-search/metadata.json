@@ -1,0 +1,14 @@
+{
+  "topic": "Skip List Chronos-Search",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2026-11-28T17:02:23.817947+00:00",
+  "source_file": "main.cpp",
+  "files": [
+    "types.hpp",
+    "core.hpp",
+    "engine.cpp",
+    "main.cpp"
+  ]
+}
