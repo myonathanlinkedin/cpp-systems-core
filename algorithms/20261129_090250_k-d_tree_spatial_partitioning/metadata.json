@@ -1,0 +1,14 @@
+{
+  "topic": "K-D Tree Spatial Partitioning and Nearest Neighbor Search",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2026-11-29T09:02:50.341854+00:00",
+  "source_file": "main.cpp",
+  "files": [
+    "types.hpp",
+    "core.hpp",
+    "engine.cpp",
+    "main.cpp"
+  ]
+}
