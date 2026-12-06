@@ -1,0 +1,12 @@
+{
+  "topic": "A fast, lock-free approach for efficient parallel counting of occurrences of k -mers",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2026-12-06T05:01:12.306691+00:00",
+  "source_file": "main.cpp",
+  "files": [
+    "core.cpp",
+    "main.cpp"
+  ]
+}
