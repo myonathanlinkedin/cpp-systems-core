@@ -1,0 +1,13 @@
+{
+  "topic": "JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2026-12-07T13:01:23.198146+00:00",
+  "source_file": "main.cpp",
+  "files": [
+    "types.hpp",
+    "engine.cpp",
+    "main.cpp"
+  ]
+}
