@@ -1,0 +1,14 @@
+{
+  "topic": "XnYGZip: GPU-Native Spatial Coding for Error-Bounded Point Cloud Compression",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2026-12-09T11:02:37.012989+00:00",
+  "source_file": "main.cpp",
+  "files": [
+    "types.hpp",
+    "core.hpp",
+    "core.cpp",
+    "main.cpp"
+  ]
+}
