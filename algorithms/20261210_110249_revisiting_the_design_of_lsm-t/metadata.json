@@ -1,0 +1,13 @@
+{
+  "topic": "Revisiting the design of LSM-tree Based OLTP storage engine with persistent memory",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2026-12-10T11:02:49.270190+00:00",
+  "source_file": "main.cpp",
+  "files": [
+    "types.hpp",
+    "engine.cpp",
+    "main.cpp"
+  ]
+}
