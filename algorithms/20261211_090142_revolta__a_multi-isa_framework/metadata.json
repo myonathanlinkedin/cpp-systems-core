@@ -1,0 +1,14 @@
+{
+  "topic": "Revolta: A Multi-ISA Framework for Verifying Machine Learning Kernels",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2026-12-11T09:01:42.439929+00:00",
+  "source_file": "main.cpp",
+  "files": [
+    "types.hpp",
+    "core.hpp",
+    "core.cpp",
+    "main.cpp"
+  ]
+}
