@@ -1,0 +1,14 @@
+{
+  "topic": "BanyanSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2026-12-13T02:02:44.533589+00:00",
+  "source_file": "main.cpp",
+  "files": [
+    "types.hpp",
+    "core.hpp",
+    "core.cpp",
+    "main.cpp"
+  ]
+}
