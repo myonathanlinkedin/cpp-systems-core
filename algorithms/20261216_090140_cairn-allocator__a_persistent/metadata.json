@@ -1,0 +1,12 @@
+{
+  "topic": "Cairn-Allocator: A persistent memory allocator for data-centric analytics",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2026-12-16T09:01:40.359003+00:00",
+  "source_file": "main.cpp",
+  "files": [
+    "core.cpp",
+    "main.cpp"
+  ]
+}
