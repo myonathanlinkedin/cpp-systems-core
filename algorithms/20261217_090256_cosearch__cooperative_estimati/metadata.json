@@ -1,0 +1,11 @@
+{
+  "topic": "CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2026-12-17T09:02:56.868456+00:00",
+  "source_file": "types.hpp",
+  "files": [
+    "types.hpp"
+  ]
+}
