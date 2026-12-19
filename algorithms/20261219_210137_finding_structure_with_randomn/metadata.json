@@ -1,0 +1,14 @@
+{
+  "topic": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2026-12-19T21:01:37.777805+00:00",
+  "source_file": "main.cpp",
+  "files": [
+    "types.hpp",
+    "core.hpp",
+    "core.cpp",
+    "main.cpp"
+  ]
+}
