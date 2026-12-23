@@ -1,0 +1,14 @@
+{
+  "topic": "Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimation in Eelbrain",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2026-12-23T21:01:31.821036+00:00",
+  "source_file": "main.cpp",
+  "files": [
+    "types.hpp",
+    "core.hpp",
+    "core.cpp",
+    "main.cpp"
+  ]
+}
