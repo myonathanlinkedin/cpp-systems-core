@@ -1,0 +1,14 @@
+{
+  "topic": "Lock-free Data Structures for Data Stream Processing",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2026-12-24T17:01:45.939485+00:00",
+  "source_file": "main.cpp",
+  "files": [
+    "types.hpp",
+    "core.hpp",
+    "core.cpp",
+    "main.cpp"
+  ]
+}
