@@ -1,0 +1,14 @@
+{
+  "topic": "Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2026-12-28T23:03:07.230523+00:00",
+  "source_file": "main.cpp",
+  "files": [
+    "types.hpp",
+    "core.hpp",
+    "core.cpp",
+    "main.cpp"
+  ]
+}
