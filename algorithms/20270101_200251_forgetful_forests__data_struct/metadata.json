@@ -1,0 +1,12 @@
+{
+  "topic": "Forgetful Forests: Data Structures for Machine Learning on Streaming Data under Concept Drift",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2027-01-01T20:02:51.307085+00:00",
+  "source_file": "main.cpp",
+  "files": [
+    "core.cpp",
+    "main.cpp"
+  ]
+}
