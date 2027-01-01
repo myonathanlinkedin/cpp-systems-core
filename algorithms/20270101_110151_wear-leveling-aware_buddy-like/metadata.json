@@ -1,0 +1,13 @@
+{
+  "topic": "Wear-leveling-aware buddy-like memory allocator for persistent memory file systems",
+  "language": "C++",
+  "extension": ".cpp",
+  "category": "cpp",
+  "timestamp_utc": "2027-01-01T11:01:51.809046+00:00",
+  "source_file": "main.cpp",
+  "files": [
+    "types.hpp",
+    "engine.cpp",
+    "main.cpp"
+  ]
+}
